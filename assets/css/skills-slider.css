@@ -1,0 +1,165 @@
+/* ─────────────────────────────
+   Skill Slider Container
+───────────────────────────── */
+.skill-slider-wrapper {
+  width: 100%;
+  max-width: 1200px;
+  margin: 0 auto;
+  background-color: #fff;
+  border-radius: 25px;
+  overflow: hidden;
+  position: relative;
+}
+
+.skill-slider-track {
+  display: flex;
+  transition: transform 0.6s ease-in-out;
+  will-change: transform;
+}
+
+.skill-slide {
+  min-width: 100%;
+  box-sizing: border-box;
+}
+
+.skill-content-box {
+  padding: 1.75rem;
+  border-radius: 25px;
+  width: 100%;
+  box-sizing: border-box;
+}
+
+.skill-content-row {
+  display: flex;
+  flex-wrap: nowrap;
+  gap: 2rem;
+  align-items: center;
+}
+
+.skill-left {
+  flex: 0 0 70%;
+  max-width: 70%;
+  display: flex;
+  flex-direction: column;
+  box-sizing: border-box;
+}
+
+.skill-right {
+  flex: 0 0 30%;
+  max-width: 30%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-sizing: border-box;
+}
+
+.skill-right img {
+  width: 300px;
+  height: auto;
+  border-radius: 10px;
+  display: block;
+}
+
+.skill-title {
+  font-size: 2rem;
+  font-weight: 700;
+  margin: 30px 0 50px;
+  color: var(--ar-header-color);
+}
+
+/* ─────────────────────────────
+   Bullet List Styling
+───────────────────────────── */
+.skill-list {
+  list-style: disc inside;
+  padding-left: 0;
+  margin: 0 0 1rem;
+}
+
+.skill-list {
+  list-style: none;
+  padding-left: 0;
+  margin: 0 0 1rem;
+}
+
+.skill-list li {
+  position: relative;
+  padding-left: 1.5rem;
+  margin-bottom: 0.75rem;
+  font-size: 0.95rem;
+  line-height: 1.6;
+  color: var(--ar-body-text);
+}
+
+.skill-list li::before {
+  content: '';
+  position: absolute;
+  top: 0.50rem;
+  left: 0;
+  width: 0.6rem;
+  height: 0.6rem;
+  background-color: var(--bullet-color, #333);
+}
+
+.skill-list li::marker {
+  color: var(--bullet-color, #333);
+}
+
+/* ─────────────────────────────
+   Navigation Arrows
+───────────────────────────── */
+.skill-slider-nav {
+  position: absolute;
+  top: -50px;
+  right: 0;
+  display: flex;
+  gap: 10px;
+  z-index: 10;
+}
+
+.skill-slider-nav button {
+  background: none;
+  border: none;
+  font-size: 2rem;
+  cursor: pointer;
+  margin: 0 1.5rem;
+  color: #9f9f9f;
+  transition: color 0.3s ease;
+}
+
+.skill-slider-nav button:hover {
+  color: var(--secondary-color);
+}
+
+/* ─────────────────────────────
+   Responsive Layout
+───────────────────────────── */
+@media (max-width: 1024px) {
+  .skill-content-row {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .skill-left,
+  .skill-right {
+    flex: 0 0 100%;
+    max-width: 100%;
+  }
+
+  .skill-right {
+    order: -1;
+    justify-content: center;
+    margin-bottom: 1rem;
+  }
+}
+
+@media (max-width: 768px) {
+  .skill-right {
+    display: none !important;
+  }
+
+  .skill-left {
+    flex: 0 0 100%;
+    max-width: 100%;
+  }
+}

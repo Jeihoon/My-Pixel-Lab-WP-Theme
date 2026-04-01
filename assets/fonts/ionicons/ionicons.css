@@ -1,0 +1,13 @@
+@font-face {
+  font-family: 'Ionicons';
+  src: url('../fonts/ionicons/ionicons.woff2') format('woff2'),
+       url('../fonts/ionicons/ionicons.woff') format('woff'),
+       url('../fonts/ionicons/ionicons.ttf') format('truetype');
+  font-weight: normal;
+  font-style: normal;
+}
+
+.ion-chevron-up:before {
+  content: "\f3d8"; /* or appropriate Unicode */
+  font-family: 'Ionicons';
+}
